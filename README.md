@@ -250,7 +250,7 @@ If you're interested in contributing to **Form2Mail**, feel free to submit issue
 
 ## Resources
 
-- [**Latest Article**](https://dansasser.me/posts/self-hosted-form-api-for-static-sites-form2mail-vs-formspree-vs-google-forms-showdown/)
+- [**Latest Article**](https://dansasser.blog/posts/self-hosted-form-api-for-static-sites-form2mail-vs-formspree-vs-google-forms-showdown/)
 
 - [**Gorombo Software Development**](https://gorombo.com)
 
